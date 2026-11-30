@@ -743,13 +743,85 @@ html[data-tr="off"] .tr,html[data-tr="off"] .hwt .tr{display:none}
 html:not(#_) .btn.recording{background:var(--bad);border-color:var(--bad);color:#fff}
 html[data-tr="off"] .recword .tr{display:block}
 html:not(#_):not([data-theme="dark"]) .pic.g-numbers{color:#8a4e0c!important}
+
+/* ===== rev 38: Today, header, unit map ===== */
+html:not(#_) .topbar .brand .bt{display:flex;flex-direction:column;line-height:1.05;white-space:nowrap}
+html:not(#_) .topbar .brand .bt b{font:600 1.02rem var(--disp)} html:not(#_) .topbar .brand .bt small{font:400 .74rem var(--body);opacity:.85}
+html:not(#_) .topbar .ico{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;color:inherit;border:1px solid color-mix(in srgb,currentColor 30%,transparent);text-decoration:none}
+.today .greet{margin:0;color:var(--soft);font-size:.98rem}
+.tday{background:var(--p1);color:#fff;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 18px 30px -22px color-mix(in srgb,var(--p1) 90%,transparent)}
+.tday .tdm{display:flex;justify-content:space-between;font-size:.82rem;font-weight:500;opacity:.92}
+.tday .tdw{display:flex;align-items:center;gap:16px}
+.tday .tdh{font-family:var(--heb);font-size:3.9rem;line-height:1;font-weight:700;color:#ffe7ad}
+.tday .tdt{display:flex;flex-direction:column;gap:2px;min-width:0} .tday .tdt b{font:600 1.45rem var(--disp)} .tday .tdt small{font-size:.9rem;opacity:.92} .tday .tdt small *{font:inherit;font-weight:700;color:#ffe7ad!important;background:none!important}
+.tgo{background:#ffe7ad;color:#1c1300;border:0;border-radius:14px;min-height:54px;display:flex;align-items:center;justify-content:center;font:600 1.06rem var(--body);text-decoration:none;cursor:pointer}
+.tgo:disabled{opacity:.6}
+.ttiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:3px;min-height:100px;text-align:left;color:var(--ink);text-decoration:none;font:inherit;cursor:pointer}
+div.tile{cursor:default} .tile b{font:600 1.75rem var(--body);color:var(--p1)} .tile b.st{color:#9a5b00} .tile span{font-size:.82rem;line-height:1.25} .tile small{font-size:.75rem;color:var(--soft)}
+.tile:disabled{opacity:.75;cursor:default}
+.tile.dark{background:#141a3a;border-color:#141a3a;color:#fff} .tile.dark .heb{font-family:var(--heb);font-size:1.6rem;color:#ffe7ad;line-height:1.1} .tile.dark small{color:#c9cbe0}
+.eve{display:flex;align-items:center;gap:12px;background:#151b40;border:1px solid #3a4284;border-radius:18px;padding:12px 14px;color:#ece9ff;text-align:left;font:inherit;cursor:pointer}
+.eve .moon{color:#ffe7ad;display:flex} .eve .et{flex:1;display:flex;flex-direction:column} .eve .et b{font-weight:600} .eve .et small{font-size:.8rem;color:#c3c6e4} .eve .go{background:#ffe7ad;color:#1c1300;border-radius:10px;padding:8px 12px;font-weight:600;font-size:.85rem}
+.tcourse .th{display:flex;justify-content:space-between;align-items:baseline} .tcourse h2{margin:0;font-size:1.02rem}
+.ustrip{display:flex;gap:8px;margin:12px 0 10px;overflow:hidden}
+.ustrip .ui{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--soft);font-size:.7rem;min-width:44px}
+.ustrip .ui .ub,.ugrid .ub,.ucur .ub{position:static;display:block;width:46px;height:46px;background-size:1012px 46px;border-radius:50%;filter:grayscale(1) opacity(.45) hue-rotate(var(--hue))}
+.ustrip .ui.done .ub,.ugrid .ug.done .ub{filter:hue-rotate(var(--hue))} .ustrip .ui.now .ub,.ugrid .ug.now .ub,.ucur .ub{filter:hue-rotate(var(--hue));box-shadow:0 0 0 3px var(--p1)}
+.ustrip .ui.now{color:var(--p1);font-weight:600} .ustrip .ui.done{color:var(--good)}
+.ubx{background:radial-gradient(circle,#ffe7ad 0 22%,#d9a934 23% 46%,transparent 47%)!important;filter:grayscale(1) opacity(.45)}
+.done .ubx,.now .ubx,.ucur .ubx{filter:none!important}
+.tbar{height:8px;border-radius:4px;background:var(--line);overflow:hidden} .tbar i{display:block;height:100%;background:var(--p1);border-radius:4px}
+.umap .ucur{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)} .umap .uct{flex:1;display:flex;flex-direction:column} .umap .uct small{color:var(--soft);font-size:.78rem} .umap .uct b{font-size:1.02rem}
+.ugrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 4px;margin:14px 0 8px}
+.ug{background:none;border:0;padding:4px 0;display:flex;flex-direction:column;align-items:center;gap:3px;font:inherit;color:var(--ink);cursor:pointer;border-radius:12px;min-height:44px}
+.ug .un{font-size:.7rem;line-height:1.2;text-align:center} .ug .us{font-size:.66rem;color:var(--p1);font-weight:600;min-height:.8rem} .ug.done .us{color:var(--good)}
+.rootlink{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)} .rootlink .heb{font-family:var(--heb);font-size:2rem;color:var(--p1)} .rootlink span:nth-child(2){flex:1;display:flex;flex-direction:column} .rootlink small{color:var(--soft)} .rootlink>span:last-child{font-size:1.6rem;color:var(--soft)}
+
+/* ===== rev 38: night mode, the games' night stage carried into the app ===== */
+html[data-night="1"]:not(#_):not(#__){--paper:#0a0e26;--card:#151b40;--solid:#151b40;--ink:#ece9ff;--soft:#b9bcd9;--line:#2c346e;--accent:#ffd27a;--accent-soft:rgba(255,210,122,.14);--blue:#aab3ff;--blue-soft:rgba(170,179,255,.14);--good:#62d69e;--warn:#ffcf6b;--bad:#ff9d9d;--p1:#aab3ff;--p2:#aab3ff;--gold:#ffd27a;--onGold:#1c1300;--shadow:0,0,0;color-scheme:dark}
+html[data-night="1"]:not(#_):not(#__),html[data-night="1"]:not(#_):not(#__) body{background:#0a0e26;color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) body::before{background:radial-gradient(1.2px 1.2px at 12% 8%,#fff9 50%,transparent 51%),radial-gradient(1px 1px at 78% 14%,#fff7 50%,transparent 51%),radial-gradient(1.4px 1.4px at 54% 4%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 90% 48%,#fff6 50%,transparent 51%),radial-gradient(1.2px 1.2px at 8% 62%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 40% 82%,#fff5 50%,transparent 51%);opacity:1}
+html[data-night="1"]:not(#_):not(#__) .topbar{background:rgba(10,14,38,.92);border-bottom-color:var(--line);color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) .topbar .brand{color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) .card,html[data-night="1"]:not(#_):not(#__) .stat,html[data-night="1"]:not(#_):not(#__) .cell,html[data-night="1"]:not(#_):not(#__) .fc,html[data-night="1"]:not(#_):not(#__) .hw,html[data-night="1"]:not(#_):not(#__) .num,html[data-night="1"]:not(#_):not(#__) .sdcell,html[data-night="1"]:not(#_):not(#__) .evo div,html[data-night="1"]:not(#_):not(#__) .badge,html[data-night="1"]:not(#_):not(#__) dialog,html[data-night="1"]:not(#_):not(#__) .tile,html[data-night="1"]:not(#_):not(#__) .line{background:var(--card);border-color:var(--line);color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) .btn,html[data-night="1"]:not(#_):not(#__) .chip{background:#1d2450;border-color:var(--line);color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) .btn.primary,html[data-night="1"]:not(#_):not(#__) .btn.gold,html[data-night="1"]:not(#_):not(#__) .chip[aria-pressed="true"],html[data-night="1"]:not(#_):not(#__) .chip[aria-current="page"],html[data-night="1"]:not(#_):not(#__) .btn.hit{background:#aab3ff;border-color:#aab3ff;color:#0a0e26}
+html[data-night="1"]:not(#_):not(#__) .btn.gold *{color:#0a0e26}
+html[data-night="1"]:not(#_):not(#__) .btn.hit,html[data-night="1"]:not(#_):not(#__) .num.done{background:#2f8a5f;border-color:#2f8a5f;color:#fff}
+html[data-night="1"]:not(#_):not(#__) textarea,html[data-night="1"]:not(#_):not(#__) input[type="text"],html[data-night="1"]:not(#_):not(#__) input[type="search"],html[data-night="1"]:not(#_):not(#__) #gate input{background:#10163a;border-color:var(--line);color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) input::placeholder,html[data-night="1"]:not(#_):not(#__) textarea::placeholder{color:#9ea2c4}
+html[data-night="1"]:not(#_):not(#__) #gate{background:#0a0e26;color:var(--ink)}
+html[data-night="1"]:not(#_):not(#__) .tabs{background:rgba(21,27,64,.9);border-color:var(--line)}
+html[data-night="1"]:not(#_):not(#__) .tab{color:var(--soft)} html[data-night="1"]:not(#_):not(#__) .tab[aria-current="page"]{background:rgba(255,210,122,.14);color:#ffd27a} html[data-night="1"]:not(#_):not(#__) .tab[aria-current="page"] .g{color:#ffd27a}
+html[data-night="1"]:not(#_):not(#__) .hero{background:#151b40;border:1px solid var(--line)}
+html[data-night="1"]:not(#_):not(#__) .pic{background:color-mix(in srgb,var(--a) 22%,#151b40);color:color-mix(in srgb,var(--a) 75%,#fff)}
+html[data-night="1"]:not(#_):not(#__) .pic svg{stroke:color-mix(in srgb,var(--a) 75%,#fff)}
+html[data-night="1"]:not(#_):not(#__) .gs,html[data-night="1"]:not(#_):not(#__) .gc,html[data-night="1"]:not(#_):not(#__) .evo .c,html[data-night="1"]:not(#_):not(#__) .c,html[data-night="1"]:not(#_):not(#__) th,html[data-night="1"]:not(#_):not(#__) .soft{color:var(--soft)}
+html[data-night="1"]:not(#_):not(#__) .heb,html[data-night="1"]:not(#_):not(#__) .w{color:#ffe7ad}
+html[data-night="1"]:not(#_):not(#__) .hl{color:#ffd27a}
+html[data-night="1"]:not(#_):not(#__) a{color:#c3c9ff}
+html[data-night="1"]:not(#_):not(#__) .tday{background:#151b40;border:1px solid #3a4284;box-shadow:none}
+html[data-night="1"]:not(#_):not(#__) .tday .tdh{text-shadow:0 0 18px rgba(255,231,173,.5)}
+html[data-night="1"]:not(#_):not(#__) .tile b{color:#aab3ff} html[data-night="1"]:not(#_):not(#__) .tile b.st{color:#f2b46a} html[data-night="1"]:not(#_):not(#__) .tile.dark{background:#1d2450;border-color:#3a4284}
+html[data-night="1"]:not(#_):not(#__) .tbar i{background:#ffd27a}
+html[data-night="1"]:not(#_):not(#__) canvas.trace{background:#10163a}
+html[data-night="1"]:not(#_):not(#__) .loadbar{background:#1d2450}
+html[data-night="1"]:not(#_):not(#__) :focus-visible{outline-color:#ffd27a}
+html[data-night="1"]:not(#_):not(#__) .big,html[data-night="1"]:not(#_):not(#__) .fc .w,html[data-night="1"]:not(#_):not(#__) .hwh{color:#ffe7ad}
+.looks{display:flex;flex-direction:column;gap:8px}.look{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);cursor:pointer}.look.on{border:2px solid var(--p1)}.look input{width:20px;height:20px;accent-color:var(--p1)}.look span{display:flex;flex-direction:column}.look small{color:var(--soft);font-size:.8rem}
+html[data-night="1"]:not(#_):not(#__) a.tgo,html[data-night="1"]:not(#_):not(#__) .tgo{color:#1c1300}
+html[data-night="1"]:not(#_):not(#__) .sw{background:var(--card);border-color:var(--line);color:var(--ink)} html[data-night="1"]:not(#_):not(#__) .sw span{color:var(--ink)} html[data-night="1"]:not(#_):not(#__) .sw[aria-pressed="true"]{border-color:#ffd27a}
+html[data-night="1"]:not(#_):not(#__) .rootchip{background:#1d2450;border-color:var(--line);color:#c9ceff}
+html[data-night="1"]:not(#_):not(#__) .pic.g-numbers{color:color-mix(in srgb,var(--a) 75%,#fff)!important}
+html[data-night="1"]:not(#_):not(#__) dialog .bar{background:rgba(21,27,64,.96)}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f7f6f2"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Free Speech">
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
-<header class="topbar"><a class="brand" href="#lessons"><img src="media/logo-s.webp" alt="" width="34" height="34"><span>Free Speech in Hebrew</span></a><span class="tbl"><a class="gear" href="#guide">Guide</a><a class="gear" href="#settings" aria-label="Settings and about">Settings</a></span></header>
+<header class="topbar"><a class="brand" href="#today" aria-label="Free Speech in Hebrew, today"><img src="media/logo-s.webp" alt="" width="34" height="34"><span class="bt"><b>Free Speech</b><small>in Hebrew</small></span></a><span class="tbl"><a class="ico" href="#guide" aria-label="Guide: how to study"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg></a><a class="ico" href="#settings" aria-label="Settings and about"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a></span></header>
 <main id="app"></main>
 <div id="gate" hidden></div>
 <nav class="tabs" aria-label="Sections"><div class="in" id="tabs"></div></nav>
@@ -913,6 +985,44 @@ function rootDia(r){const ids=r.w.filter(id=>W[id]&&W[id].a).slice(0,6),n=ids.le
 
 /* ---------- views ---------- */
 const V={};
+
+/* ---------- Today: one clear next step (rev 38) ---------- */
+const UNIT_KEYS="ABCDEFGHIJKLMNOPQRSTUV";
+function unitBadge(u,cls){const bi=UNIT_KEYS.indexOf(u[0]);return bi<0?h("i",{class:"ub ubx "+(cls||""),"aria-hidden":"true"}):h("i",{class:"ub "+(cls||""),style:"background-position:"+(bi*100/21).toFixed(3)+"% 0","aria-hidden":"true"});}
+function unitState(u){const idx=LESSONS.map((l,i)=>i).filter(i=>LESSONS[i].u===u[0]);const dn=idx.filter(i=>S.lessons[i]&&S.lessons[i].done).length;return {idx,dn,all:idx.length&&dn===idx.length,first:idx[0],last:idx[idx.length-1]};}
+function streak(){const lg=S.log||{};let d=today();if(!lg[d])d--;let n=0;while(lg[d]){n++;d--;}let best=0,run=0;const ks=Object.keys(lg).map(Number).filter(k=>lg[k]).sort((a,b)=>a-b);let prev=null;ks.forEach(k=>{run=prev!=null&&k===prev+1?run+1:1;best=Math.max(best,run);prev=k;});return {n,best:Math.max(best,n)};}
+function nightNow(){const m=S.look||"auto";if(m==="dark")return true;if(m==="light")return false;try{if(matchMedia("(prefers-color-scheme: dark)").matches)return true;}catch(e){}
+ const d=new Date(),doy=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5),c=Math.cos(2*Math.PI*(doy-172)/365),set=18.4+1.6*c,rise=6.1-0.6*c,hr=d.getHours()+d.getMinutes()/60;return hr>=set||hr<rise;}
+function unitStrip(){const cur=UNITS.findIndex(u=>!unitState(u).all);const c=cur<0?UNITS.length-1:cur,from=Math.max(0,Math.min(c-2,UNITS.length-6));
+ return h("div",{class:"ustrip"},UNITS.slice(from,from+6).map((u,j)=>{const i=from+j,st=unitState(u);const lab=st.all?"done":i===c?"now":i===c+1?"next":"";return h("a",{class:"ui"+(st.all?" done":i===c?" now":""),href:"#lessons","aria-label":"Unit "+u[0]+", "+u[1]+(lab?", "+lab:"")},unitBadge(u),h("span",{},lab||" "));}));}
+V.today=()=>{const tot=LESSONS.length,nx=nextLesson(),dn=lessonsDone(),nd=due().length,all=nx>=tot,l=LESSONS[Math.min(nx,tot-1)],w0=W[l.words[0]]||{he:"א",tr:"",en:""},st=streak();
+ const hr=new Date().getHours(),greet=(hr<12?"Good morning":hr<18?"Good afternoon":"Good evening")+(S.name?", "+S.name:"")+".";
+ const start=()=>{if(S.start==null){S.start=today();save();}};
+ const rev=()=>startSession(due().map((w,i)=>({id:w.id,mode:i%2?"find":"pic"})),"Review","#today");
+ const g=(typeof GAMES!=="undefined"&&GAMES.length)?GAMES[today()%GAMES.length]:null;
+ const words=vocab();
+ const eve=nightNow()&&(hr>=17||hr<2)&&S.eve!==0&&Object.keys(S.cards).length>=5?(()=>{const pool=Object.keys(S.cards).filter(id=>W[id]).sort((a,b)=>(S.cards[a].d||0)-(S.cards[b].d||0)).slice(0,5);return h("button",{class:"eve",onclick:()=>startSession(pool.map(id=>({id,mode:"pic"})),"Before bed","#today")},h("span",{class:"moon","aria-hidden":"true",html:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>'}),h("span",{class:"et"},h("b",{},"5 words before bed"),h("small",{},"2 minutes. Sleep helps them stick.")),h("span",{class:"go"},"Go"));})():null;
+ return h("div",{class:"stack today"},
+  h("p",{class:"greet"},greet+(all?" You finished every lesson.":" Here is today.")),
+  h("section",{class:"tday"},
+   h("div",{class:"tdm"},h("span",{},all?"Course complete":"Next lesson · "+(nx+1)+" of "+tot),h("span",{},all?"":"about "+(nx===0?10:25)+" min")),
+   h("div",{class:"tdw"},h("span",{class:"tdh",lang:"he",dir:"rtl"},w0.he),h("span",{class:"tdt"},h("b",{},all?"Keep it fresh":l.t),h("small",{html:all?"Daily reviews keep every word ready.":(w0.tr?trHtml(w0.tr)+" · ":"")+w0.en+", and "+(l.words.length-1)+" more words"}))),
+   all?h("button",{class:"tgo",onclick:rev,disabled:!nd},nd?"Review "+nd+" words":"Nothing due today"):h("a",{class:"tgo",href:"#lesson-"+(nx+1),onclick:start},"Start lesson "+(nx+1))),
+  eve,
+  h("div",{class:"ttiles"},
+   h("button",{class:"tile",onclick:rev,disabled:!nd},h("b",{},String(nd)),h("span",{},nd===1?"review due":"reviews due"),h("small",{},nd?"about "+Math.max(1,Math.round(nd*6/60))+" min":"all caught up")),
+   g?h("a",{class:"tile dark",href:"#"+g[0]},h("span",{class:"heb",lang:"he",dir:"rtl"},g[2].split(" ")[0]),h("span",{},"Game of the day"),h("small",{},g[3])):null,
+   h("div",{class:"tile"},h("b",{class:"st"},String(st.n)),h("span",{},st.n===1?"day streak":"day streak"),h("small",{},"best "+st.best))),
+  h("section",{class:"card tcourse"},h("div",{class:"th"},h("h2",{},"Your course"),h("a",{href:"#lessons"},"See the map")),unitStrip(),
+   h("div",{class:"tbar",role:"img","aria-label":dn+" of "+tot+" lessons done"},h("i",{style:"width:"+(100*dn/tot).toFixed(1)+"%"})),
+   h("p",{class:"small soft"},dn+" of "+tot+" lessons · "+words.met+" words met, "+words.solid+" solid")),
+  backupNudge());};
+function unitMap(){const cur=UNITS.findIndex(u=>!unitState(u).all),c=cur<0?-1:cur;
+ const curU=c>=0?UNITS[c]:null,cs=curU?unitState(curU):null,nxt=nextLesson();
+ return h("div",{class:"card umap"},
+  curU?h("div",{class:"ucur"},unitBadge(curU,"now"),h("span",{class:"uct"},h("small",{},"Unit "+curU[0]+" · now"),h("b",{},curU[1]),h("small",{},"Lessons "+(cs.first+1)+" to "+(cs.last+1)+" · "+cs.dn+" done")),h("a",{class:"btn primary",href:"#lesson-"+(Math.min(nxt,LESSONS.length-1)+1)},"Continue")):h("p",{},"Every unit is done."),
+  h("div",{class:"ugrid"},UNITS.map((u,i)=>{const st=unitState(u);return h("button",{class:"ug"+(st.all?" done":i===c?" now":""),onclick:()=>{const el=document.getElementById("unit-"+u[0]);if(el){el.open=true;el.scrollIntoView({behavior:"smooth",block:"start"});}},"aria-label":"Unit "+u[0]+", "+u[1]+", "+st.dn+" of "+st.idx.length+" lessons done"},unitBadge(u),h("span",{class:"un"},u[1]),h("span",{class:"us"},st.all?"done":i===c?st.dn+" of "+st.idx.length:""));})),
+  h("p",{class:"small soft"},LESSONS.length+" lessons in "+UNITS.length+" units, based on Alana Shuster's teaching method. Each badge lights up when its unit is done."));}
 function backupNudge(){if(SYNC)return null;const dn=lessonsDone();if(dn<3)return null;const last=S.lastBackup||0,snooze=S.bkSnooze||0,wk=7*864e5;
  if(Date.now()-last<wk||Date.now()-snooze<wk||(S.saved||0)<=last)return null;
  const out=h("span",{class:"small soft","aria-live":"polite"},"");const el=h("div",{class:"card nudge"},h("h3",{},"Keep your progress safe"),
@@ -922,15 +1032,14 @@ function backupNudge(){if(SYNC)return null;const dn=lessonsDone();if(dn<3)return
 V.lessons=()=>{
  const nx=nextLesson(),nd=due().length;
  return h("div",{class:"stack"},
-  heroBlock(nx,nd),
-  backupNudge(),
-  h("div",{class:"card"},h("h3",{},"Route"),routeDia(),h("p",{class:"small soft"},LESSONS.length+" short lessons in "+UNITS.length+" units, based on Alana Shuster's teaching method. Every word has a picture and a real recording of an Israeli speaker.")),
+  h("div",{},h("h1",{},"Your course")),
+  unitMap(),
   h("div",{class:"card"},h("h3",{},"How every lesson runs"),stepsDia(),h("p",{class:"small soft"},"The method's own rule: do every step, in order, every time. Steps 2 and 4 matter most.")),
   flightLog(),
   talkathon(),
   UNITS.map(u=>{const idx=LESSONS.map((l,i)=>i).filter(i=>LESSONS[i].u===u[0]),all=idx.every(i=>S.lessons[i]&&S.lessons[i].done);
    const cards=idx.map(i=>{const l=LESSONS[i],st=S.lessons[i]||{},d=st.done;return h("a",{class:"card lcard",href:"#lesson-"+(i+1)},h("span",{class:"num"+(d?" done":i===nx?" next":"")},String(i+1)),h("div",{},h("h3",{},l.t),h("div",{class:"small soft"},l.goal),h("div",{class:"pics",style:"margin-top:6px"},l.words.filter(id=>W[id]).map(id=>pic(id,"sm")))),h("span",{class:"small soft"},d?"done":[1,2,3,4].filter(k=>st["s"+k]).length+"/4"));});
-   return [h("div",{class:"unit"+(all?" earned":"")},(()=>{const bi="ABCDEFGHIJKLMNOPQRSTUV".indexOf(u[0]);return bi<0?h("i",{class:"ub ubx","aria-hidden":"true"}):h("i",{class:"ub",style:"background-position:"+(-52*bi)+"px 0","aria-hidden":"true"});})(),h("div",{class:"eyebrow"},"Unit "+u[0]+(all?" · complete":"")),h("h2",{},u[1]),h("p",{class:"small soft"},u[2])),all?h("details",{class:"unitdone"},h("summary",{class:"small soft"},"All "+idx.length+" lessons finished. Tap to show them."),h("div",{class:"stack"},cards)):cards];}),
+   return [h("div",{class:"unit"+(all?" earned":""),id:"unit-"+u[0]},(()=>{const bi="ABCDEFGHIJKLMNOPQRSTUV".indexOf(u[0]);return bi<0?h("i",{class:"ub ubx","aria-hidden":"true"}):h("i",{class:"ub",style:"background-position:"+(-52*bi)+"px 0","aria-hidden":"true"});})(),h("div",{class:"eyebrow"},"Unit "+u[0]+(all?" · complete":"")),h("h2",{},u[1]),h("p",{class:"small soft"},u[2])),all?h("details",{class:"unitdone"},h("summary",{class:"small soft"},"All "+idx.length+" lessons finished. Tap to show them."),h("div",{class:"stack"},cards)):cards];}),
   h("a",{class:"card lcard",href:"#read"},h("span",{class:"num"},String(LESSONS.length+1)),h("div",{},h("h3",{},"Skip-read Genesis 1:1-5"),h("div",{class:"small soft"},"The method's reading strategy on the first verses of the Bible."),h("div",{class:"pics",style:"margin-top:6px"},["bereshit","elohim","shamayim","erets","or","yom","layla"].map(id=>pic(id,"sm")))),h("span",{class:"small soft"},"read")),
   h("a",{class:"card lcard",href:"#forms"},h("span",{class:"num"},String(LESSONS.length+2)),h("div",{},h("h3",{},"Forms workshop: she, they, I did"),h("div",{class:"small soft"},"The next rungs of the ladder, as a reference sheet. No built-in recordings exist for these forms, so each one links out to native speakers.")),h("span",{class:"small soft"},"ref")));
 };
@@ -1152,7 +1261,6 @@ V.words=()=>{
  const tile=(n,t)=>h("div",{},h("div",{style:"font-size:1.6rem;font-weight:600"},String(n)),h("div",{class:"small soft"},t));
  return h("div",{class:"stack"},
   h("div",{},h("div",{class:"eyebrow"},"Review and the word bank"),h("h1",{},"Words")),
-  vocabCard(),weakCard(),
   h("div",{class:"card"},
    h("div",{class:"row",style:"justify-content:space-between"},tile(nd,"due for review"),tile(Object.keys(S.cards).length,"in your deck"),tile(known(),"holding steady")),
    h("div",{class:"row"},[5,10,18].map(m=>h("button",{class:"btn",disabled:!nd&&!(nextLesson()>=LESSONS.length&&un.length),onclick:()=>{const cap=m*5,dd=due().map(w=>[recallNow(S.cards[w.id])??0,w]).sort((p,q)=>p[0]-q[0]).slice(0,cap).map((x,i)=>({id:x[1].id,mode:i%3===2?"find":"pic"}));const room=Math.floor((cap-dd.length)/2),nw=nextLesson()>=LESSONS.length?un.slice(0,Math.min(S.newPerDay,room)).map(w=>({id:w.id,mode:"new"})):[];startSession([...dd,...nw],m+"-minute session","#words");}},"I have "+m+" min"))),
@@ -1161,9 +1269,11 @@ V.words=()=>{
     h("button",{class:"btn",onclick:()=>{const pool=DECK.filter(w=>S.cards[w.id]);const src=pool.length>=8?pool:DECK.slice(0,30);startSession(shuffle(src).slice(0,10).map(w=>({id:w.id,mode:"listen",free:1,pool:src})),"Listening","#words");}},"Listening drill")),
    h("label",{class:"row small"},h("input",{type:"checkbox",id:"slow",checked:S.slow,onchange:e=>{S.slow=e.target.checked;save();}}),"Play at 75% speed (same recording, pitch kept)"),
    h("p",{class:"small soft"},"Lesson words enter your deck in step 2 of each lesson. Extra words are for after the lessons, or when you want more. A timed session takes your shakiest due words first.")),
-  schedPanel(),
   h("div",{class:"card"},h("h3",{},"Browse and listen"),h("input",{type:"search",id:"find",placeholder:"Search English or Hebrew",style:"font:inherit;padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)",oninput:e=>{q=e.target.value.trim().toLowerCase();drawList();}}),seg,
    h("p",{class:"small soft"},"The part in ",h("span",{class:"hl"},"this colour")," is the stressed syllable. \"kh\" is the rough sound in Bach."),list),
+  h("a",{class:"card rootlink",href:"#roots"},h("span",{class:"heb",lang:"he",dir:"rtl"},"שֹׁרֶשׁ"),h("span",{},h("b",{},"Root families"),h("small",{},"Three letters carry the idea. See how words grow from them.")),h("span",{"aria-hidden":"true"},"›")),
+  vocabCard(),weakCard(),
+  schedPanel(),
   tutor());
 };
 function tutor(){
@@ -1207,7 +1317,7 @@ V.read=()=>{
 const tbl=(head,rows)=>h("div",{class:"scroll"},h("table",{},h("thead",{},h("tr",{},head.map(x=>h("th",{},x)))),h("tbody",{},rows.map(r=>h("tr",{},r.map(c=>h("td",{},c)))))));
 const src=(u,t)=>h("a",{href:u,target:"_blank",rel:"noopener"},t);
 V.method=()=>h("div",{class:"stack"},
- h("div",{},h("div",{class:"eyebrow"},"What the research found"),h("h1",{},"The method and the plan")),
+ h("div",{},h("div",{class:"eyebrow"},"What the research found"),h("h1",{},"The method and the plan")),gnav("method"),
  h("div",{class:"card"},h("h3",{},"Who built it"),
   tbl(["Person","Role"],[
    ["Alana Shuster, PhD","Teaches Beginning and Intermediate Hebrew and an advanced practicum at UC San Diego. Lecturer and Hebrew program advisor at San Diego State. Author of the course book \"Free Speech in Hebrew, Level 1\" (Cognella, 2018)."],
@@ -1294,7 +1404,10 @@ const CONTACT={name:"Joshua Stoltz",email:"josh.stoltz43@gmail.com",phone:"760-8
 const THEMES=[["blue","Blue"],["sea","Sea teal"],["garden","Garden green"],["clay","Clay coral"],["plum","Plum"],["sun","Sunflower"]];
 const applyTheme=()=>{const k=THEMES.some(x=>x[0]===S.theme)?S.theme:"blue";document.documentElement.dataset.theme=k;};applyTheme();
 applyAids();
+
+const applyLook=()=>{document.documentElement.dataset.night=nightNow()?"1":"0";const mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.setAttribute("content",nightNow()?"#0a0e26":"#f7f6f2");};
 const applyBig=()=>{document.documentElement.style.fontSize=S.big?"118%":"";};applyBig();
+setTimeout(()=>{applyLook();setInterval(applyLook,300000);try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyLook);}catch(e){}},0);
 function gate(){const g=$("#gate");if(!g)return;if(/[?&]nogate/.test(location.search))return;let seen=false;try{seen=sessionStorage.getItem("hfs-gate")==="1";}catch(e){}
  if(seen&&S.welcomed)return;const first=!S.welcomed;const nx=nextLesson(),dn=lessonsDone();
  const inp=h("input",{type:"text",maxlength:"24",autocomplete:"given-name",placeholder:"Your first name (optional)",value:S.name||"","aria-label":"Your first name, optional"});
@@ -1339,6 +1452,10 @@ V.settings=()=>{const nm=h("input",{type:"text",maxlength:"24",value:S.name||"",
   h("div",{},h("div",{class:"eyebrow"},"Your file"),h("h1",{},"Settings and about")),
   h("div",{class:"card"},h("h3",{},"You"),h("p",{class:"small soft"},"Used only to greet you on the title screen."),nm),
   (()=>{const seg=h("div",{class:"swatches"});const draw=()=>seg.replaceChildren(...THEMES.map(([k,n])=>h("button",{class:"sw","data-k":k,"aria-pressed":String((S.theme||"blue")===k),onclick:()=>{S.theme=k;save();applyTheme();draw();}},h("i",{}),h("span",{},n))));draw();return h("div",{class:"card"},h("h3",{},"Colour"),h("p",{class:"small soft"},"Pick the look you like. It changes straight away and is remembered on this device."),seg);})(),
+  (()=>{const seg=h("div",{class:"looks"});const draw=()=>seg.replaceChildren(...[["auto","Automatic","Night after sunset, or whenever your phone is in dark mode"],["light","Always light",""],["dark","Always night",""]].map(([k,n,d])=>h("label",{class:"look"+((S.look||"auto")===k?" on":"")},h("input",{type:"radio",name:"look",checked:(S.look||"auto")===k,onchange:()=>{S.look=k;save();applyLook();draw();}}),h("span",{},h("b",{},n),d?h("small",{},d):null))));draw();
+   const eve=h("input",{type:"checkbox",id:"evechk",checked:S.eve!==0,onchange:e=>{S.eve=e.target.checked?1:0;save();}});
+   return h("div",{class:"card"},h("h3",{},"Light or night"),h("p",{class:"small soft"},"Night mode uses the games' night stage: deep blue, Hebrew in gold."),seg,
+    h("label",{class:"row",style:"gap:10px;align-items:center;margin-top:10px"},eve,h("span",{},"Offer five words before bed when night starts")),h("p",{class:"small soft"},"A short review close to bedtime helps new words settle while you sleep."));})(),
   (()=>{const mk=(key,on,off)=>{const seg=h("div",{class:"seg"});const draw=()=>seg.replaceChildren(...[[0,on],[1,off]].map(([k,n])=>h("button",{class:"chip","aria-pressed":String((S[key]?1:0)===k),onclick:()=>{S[key]=k;save();applyAids();draw();}},n)));draw();return seg;};
    return h("div",{class:"card"},h("h3",{},"Reading aids"),h("p",{class:"small soft"},"Start with both on. When reading feels easy, turn the English letters off. Later, turn the vowel dots off to read the way Israelis do."),h("div",{class:"eyebrow"},"English letters under the Hebrew"),mk("trOff","Show","Hide"),h("div",{class:"eyebrow"},"Vowel dots"),mk("nikOff","Show","Hide"),h("p",{class:"small soft"},"Hiding the dots takes effect on the next screen you open."));})(),
   (()=>{const seg=h("div",{class:"seg"});const draw=()=>seg.replaceChildren(...[[0,"Normal text"],[1,"Larger text"]].map(([k,n])=>h("button",{class:"chip","aria-pressed":String((S.big?1:0)===k),onclick:()=>{S.big=k;save();applyBig();draw();}},n)));draw();return h("div",{class:"card"},h("h3",{},"Text size"),h("p",{class:"small soft"},"Makes all the text and buttons bigger."),seg);})(),
@@ -1354,7 +1471,7 @@ V.settings=()=>{const nm=h("input",{type:"text",maxlength:"24",value:S.name||"",
   h("div",{class:"card"},h("h3",{},"Put it on your home screen"),tbl(["Device","How"],[["iPhone or iPad","Open the link in Safari, tap Share, then Add to Home Screen."],["Android","Open the link in Chrome, tap the three dots, then Add to Home screen."],["Computer","Bookmark the page, or keep it as a pinned tab."]]),h("p",{class:"small soft"},"After the first visit it also works without an internet connection.")),
   h("div",{class:"card"},h("h3",{},"Privacy, in plain words"),tbl(["What","Where it goes"],[["Your name and learning progress","Your device, and your private space on Claude if signed in"],["Microphone recordings","Nowhere. They play back to you and are discarded when you leave the lesson"],["Tutor messages","Sent to Claude to get a reply, like any Claude chat"],["Ads, tracking, selling data","None"]])),
   h("div",{class:"card"},h("h3",{},"Contact"),h("p",{class:"small"},"Built by "+CONTACT.name+". Found a mistake or have an idea? He would like to hear it."),CONTACT.email?h("a",{class:"btn",href:"mailto:"+CONTACT.email,style:"text-decoration:none"},CONTACT.email):null,CONTACT.phone?h("a",{class:"btn",href:"tel:"+CONTACT.phone.replace(/[^0-9+]/g,""),style:"text-decoration:none"},CONTACT.phone):null),
-  h("div",{class:"card"},h("h3",{},"About and credit"),h("p",{class:"small"},"Free Speech in Hebrew study companion, revision 37. The speak-first method and the course book Free Speech in Hebrew, Level 1 (Cognella, 2018) are the work of Alana Shuster, PhD, who teaches Hebrew at UC San Diego and San Diego State. The method was created by Zev bar-Lev. This companion is unofficial: it was built by a student, and it is not published or endorsed by her, her universities or her publisher. Any mistakes in it are the builder's, not hers."),h("p",{class:"small"},"Recordings are by volunteer native speakers, credited by name in the Method tab."),h("div",{class:"row"},h("a",{class:"btn",href:"#guide",style:"text-decoration:none"},"How to study"),h("a",{class:"btn",href:"#method",style:"text-decoration:none"},"Method, sources and credits"),h("button",{class:"btn",onclick:()=>{try{sessionStorage.removeItem("hfs-gate");}catch(e){}gate();}},"Show the title screen"))));};
+  h("div",{class:"card"},h("h3",{},"About and credit"),h("p",{class:"small"},"Free Speech in Hebrew study companion, revision 38. The speak-first method and the course book Free Speech in Hebrew, Level 1 (Cognella, 2018) are the work of Alana Shuster, PhD, who teaches Hebrew at UC San Diego and San Diego State. The method was created by Zev bar-Lev. This companion is unofficial: it was built by a student, and it is not published or endorsed by her, her universities or her publisher. Any mistakes in it are the builder's, not hers."),h("p",{class:"small"},"Recordings are by volunteer native speakers, credited by name in the Method tab."),h("div",{class:"row"},h("a",{class:"btn",href:"#guide",style:"text-decoration:none"},"How to study"),h("a",{class:"btn",href:"#method",style:"text-decoration:none"},"Method, sources and credits"),h("button",{class:"btn",onclick:()=>{try{sessionStorage.removeItem("hfs-gate");}catch(e){}gate();}},"Show the title screen"))));};
 
 
 /* which root a word belongs to */
@@ -1420,7 +1537,7 @@ V.record=()=>{const items=RECITEMS();let have={},i=0,mr=null,chunks=[],busy=fals
  return box;};
 /* study guide and cheat sheet */
 const HB=s=>h("span",{class:"heb",lang:"he",dir:"rtl"},s);
-const gnav=k=>h("div",{class:"seg"},[["guide","How to study"],["cheat","Cheat sheet"]].map(([r,n])=>h("a",{class:"chip",href:"#"+r,"aria-current":r===k?"page":null,style:"text-decoration:none"},n)));
+const gnav=k=>h("div",{class:"seg"},[["guide","How to study"],["cheat","Cheat sheet"],["method","The method"]].map(([r,n])=>h("a",{class:"chip",href:"#"+r,"aria-current":r===k?"page":null,style:"text-decoration:none"},n)));
 V.guide=()=>h("div",{class:"stack"},
  h("div",{},h("div",{class:"eyebrow"},"Start here"),h("h1",{},"How to study")),gnav("guide"),
  h("div",{class:"card"},h("h3",{},"The idea in three lines"),tbl(["Rule","What it means for you"],[
@@ -2186,10 +2303,11 @@ V.games=()=>h("div",{class:"stack"},h("div",{class:"eyebrow"},"Games"),h("h1",{}
  h("div",{class:"ghub"},...GAMES.map(g=>h("a",{class:"gcard",href:"#"+g[0],style:g[1]?"background-image:url("+STG[g[1]]+")":"background:#000"},h("span",{class:"gchip"},g[5]),gHe(g[2]),h("h3",{},g[3]),h("p",{},g[4])))),
  h("p",{class:"small soft"},G.canHear()?"On this device the phone can listen to your Hebrew. It suggests, and you always have the final word.":"This browser cannot listen to Hebrew, so the games ask you to judge yourself against the native voice. Chrome and Safari can listen."));
 
-const TABS=[["lessons","Lessons","שעור"],["words","Words","מילים"],["letters","Letters","אב"],["roots","Roots","שרש"],["games","Games","משחק"],["method","Method","דרך"]];
-function route(){G.stop();let k=(location.hash||"#lessons").slice(1);if(k==="today")k="lessons";if(k==="plan")k="method";let view,tab=k;
+const TABS=[["today","Today","היום"],["lessons","Lessons","שעור"],["words","Words","מילים"],["letters","Letters","אב"],["games","Games","משחק"]];
+function route(){G.stop();if(typeof applyLook==="function")applyLook();let k=(location.hash||"#today").slice(1);if(k==="plan")k="method";let view,tab=k;
  if(session){view=sessionView();tab=(session?session.back:location.hash).slice(1).startsWith("lesson")||k.startsWith("lesson")?"lessons":"words";}
- else{const m=k.match(/^lesson-(\d+)$/);if(m){view=lessonView(+m[1]-1);tab="lessons";}else if(k==="read"){view=V.read();tab="lessons";}else if(k==="forms"){view=V.forms();tab="lessons";}else{if(!V[k])k=tab="lessons";clearInterval(ftimer);view=V[k]();}}
+ else{const m=k.match(/^lesson-(\d+)$/);if(m){view=lessonView(+m[1]-1);tab="lessons";}else if(k==="read"){view=V.read();tab="lessons";}else if(k==="forms"){view=V.forms();tab="lessons";}else{if(!V[k])k=tab="today";clearInterval(ftimer);view=V[k]();}}
+ if(k==="roots")tab="words";if(k==="read"||k==="forms")tab="lessons";
  if(k.startsWith("g-"))tab="games";
  $("#app").replaceChildren(view);
  $("#tabs").replaceChildren(...TABS.map(([id,n,g])=>h("button",{class:"tab","aria-current":id===tab?"page":false,onclick:()=>{session=null;if(location.hash==="#"+id)route();else location.hash="#"+id;window.scrollTo(0,0);}},h("span",{class:"g","aria-hidden":"true"},g),n)));}
